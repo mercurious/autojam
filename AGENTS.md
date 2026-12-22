@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+Memory: read HANDOFF.md first; record decisions in DECISIONS.md; update both and commit before ending a session (see ~/AGENTS.md § MEMORY).
+
 ## Git identity firewall
 
 The maintainer has two GitHub identities that must never cross. Each repo belongs to exactly
